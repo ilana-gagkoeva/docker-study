@@ -1,0 +1,14 @@
+# версия Compose
+version: '3.9'
+# контейнеры, которые должны быть запущены
+services:
+  db: #сервис 1. БД PostgreSQL
+    image: postgres #последняя версия
+    environment: #переменные окружения для настройки при первом запуске
+      POSTGRES_USER: user #суперпользователь
+      POSTGRES_PASSWORD: password #пароль
+      POSTGRES_db: nameofdb #бд по умолчанию
+  volumes: #Тома: гарантируют что данные бд переживут удаление или
+  # перезапуск контейнера
+  # именованный том, сохраняется в папку с данными постгрес
+    -postgres_data:/var/lib/postgresql/data

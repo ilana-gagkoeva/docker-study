@@ -1,0 +1,6 @@
+Установить Docker Desktop
+(если еще не поставили)
+https://docker.com/products/docker-desktop
+
+Установить Docker Compose (если не работает) 
+https://docs.docker.com/compose/install/linux/#install-the-plugin-manually
